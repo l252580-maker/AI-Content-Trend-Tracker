@@ -1,0 +1,6 @@
+{
+  "name": "PulsePoint Multi-Interest Recommendation Engine",
+  "description": "Personalized news recommendation engine supporting user onboarding, customizable interest topics, Gemini AI scoring, and covered topics deduplication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,61 @@
+{
+  "users": {
+    "alex": {
+      "username": "alex",
+      "password": "password123",
+      "created_at": "2026-07-29T15:40:46.951852",
+      "interests": [
+        "Artificial Intelligence",
+        "Electric Vehicles",
+        "Cybersecurity"
+      ],
+      "covered_topics": [
+        {
+          "id": "cov_demo_1",
+          "topic": "Autonomous Driving Safety Standards 2026",
+          "interest": "Electric Vehicles",
+          "summary": "New regulatory framework for L4 self-driving vehicles.",
+          "covered_at": "2026-07-29T15:40:46.951864"
+        }
+      ]
+    },
+    "sarah": {
+      "username": "sarah",
+      "password": "password123",
+      "created_at": "2026-07-29T15:44:07.152611",
+      "interests": [
+        "Quantum Computing",
+        "Biohacking",
+        "Fintech"
+      ],
+      "covered_topics": [
+        {
+          "id": "cov_341d2600",
+          "topic": "Quantum Computing Breakthroughs in Encryption",
+          "interest": "Quantum Computing",
+          "summary": "Sample covered topic.",
+          "covered_at": "2026-07-29T15:44:07.201751"
+        }
+      ]
+    },
+    "rayyan": {
+      "username": "Rayyan",
+      "password": "wer",
+      "created_at": "2026-07-29T22:20:37.663310",
+      "interests": [
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Minecraft"
+      ],
+      "covered_topics": [
+        {
+          "id": "cov_37f5365e",
+          "topic": "Cybersecurity Breakthroughs in Enterprise Scale",
+          "interest": "Cybersecurity",
+          "summary": "Autonomous deployment pipelines and performance benchmarks. Key insights for leaders focusing on Cybersecurity.",
+          "covered_at": "2026-07-29T22:21:24.493692"
+        }
+      ]
+    }
+  }
+}

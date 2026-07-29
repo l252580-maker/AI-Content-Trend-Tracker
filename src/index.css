@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #07130F;
+    color: #ECFDF5;
+  }
+}
+
+/* Custom scrollbar for dark emerald aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #07130F;
+}
+::-webkit-scrollbar-thumb {
+  background: #162A23;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #10B981;
+}
